@@ -1,26 +1,26 @@
 class ConsultLlm < Formula
   desc "CLI for consulting LLMs from agent workflows"
   homepage "https://github.com/raine/consult-llm"
-  version "3.0.43"
+  version "3.0.44"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/raine/consult-llm/releases/download/v3.0.43/consult-llm-darwin-arm64.tar.gz"
-      sha256 "20cba852c341a033060ba8d322fae93501bb676b6810d050e2f482b426d8eac8"
+      url "https://github.com/raine/consult-llm/releases/download/v3.0.44/consult-llm-darwin-arm64.tar.gz"
+      sha256 "9ce0d5eb51df3ac093f5991316f270519b6a8707b53898703ea4e4e8f4b50d85"
     else
-      url "https://github.com/raine/consult-llm/releases/download/v3.0.43/consult-llm-darwin-x64.tar.gz"
-      sha256 "9521fb7c22c55070fd307d165273191db33b71c7f2e05f8f5252e94749749780"
+      url "https://github.com/raine/consult-llm/releases/download/v3.0.44/consult-llm-darwin-x64.tar.gz"
+      sha256 "27b59ca1abce8f7e63561339fde2f2e356dc45fcadeba18f610eee43ff1c3f01"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/raine/consult-llm/releases/download/v3.0.43/consult-llm-linux-arm64.tar.gz"
-      sha256 "b1d0d1d6ba78e13249a1e241b5c82cc20baae0e9163a8030c3ca9909f80b6b31"
+      url "https://github.com/raine/consult-llm/releases/download/v3.0.44/consult-llm-linux-arm64.tar.gz"
+      sha256 "ee6a91b40a23dea973984f53bc1597aa71bb93c7e1207c109bf458ce30d5cc8a"
     else
-      url "https://github.com/raine/consult-llm/releases/download/v3.0.43/consult-llm-linux-x64.tar.gz"
-      sha256 "ed0e96dda95a56fa2ada25b7cc236e640bd1a23ac31aad7fb1d1fd496157acc1"
+      url "https://github.com/raine/consult-llm/releases/download/v3.0.44/consult-llm-linux-x64.tar.gz"
+      sha256 "3dde11e46c77e4aace9ebb9dc9f691fee9d453ecc3c34c5754836ca052d5947f"
     end
   end
 
